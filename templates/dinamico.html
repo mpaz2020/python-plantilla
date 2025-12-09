@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es"></html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <title>Curso Django</title>
+  </head>
+  <body>
+    <h1>Hola {{name}}</h1>
+    <h3>Categorias</h3>
+    {% comment %} este es un comentario {% endcomment %}
+    <ul>
+      {% for categoria in categorias %} {% if categoria == 'Categoria 1' %}
+      <li><b>{{categoria|upper}}</b></li>
+      {% else %}
+      <li>{{categoria}}</li>
+      {% endif %} {% endfor %}
+      <h5>Total categorias: {{categorias|length}}</h5>
+    </ul>
+  </body>
+</html>
